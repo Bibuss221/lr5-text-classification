@@ -140,6 +140,8 @@ def main():
     ax.set_xlabel("Число обучающих отзывов, шт."); ax.set_ylabel("Доля правильных ответов\nна тесте (n = 400), %")
     ax.grid(alpha=0.3); ax.legend(frameon=False, loc="lower right")
     fig.tight_layout(); fig.savefig(PLOTS / "learning_curve.png"); plt.close(fig)
+    from PIL import Image  # палитра из 48 цветов: тот же рисунок, файл меньше
+    Image.open(PLOTS / "learning_curve.png").convert("RGB").quantize(colors=48, method=Image.Quantize.MEDIANCUT).save(PLOTS / "learning_curve.png", optimize=True)
 
     env = {"python": platform.python_version(), "scikit-learn": sklearn.__version__, "numpy": np.__version__,
            "seed": SEED, "vectorizer": VECTORIZER, "vocabulary_size": len(names),
