@@ -1,0 +1,6 @@
+metric,A_naive_bayes,B_logistic_regression,difference_B_minus_A
+test_size,400,400,
+correct,333,343,10
+accuracy,0.8325,0.8575,+0.0250
+accuracy_neg,0.8350,0.8500,+0.0150
+accuracy_pos,0.8300,0.8650,+0.0350

@@ -1,0 +1,19 @@
+{
+  "both_correct": 304,
+  "only_A_correct": 29,
+  "only_B_correct": 39,
+  "both_wrong": 28,
+  "mcnemar_exact_p": 0.275,
+  "confusion_A": {
+    "neg->neg": 167,
+    "neg->pos": 33,
+    "pos->neg": 34,
+    "pos->pos": 166
+  },
+  "confusion_B": {
+    "neg->neg": 170,
+    "neg->pos": 30,
+    "pos->neg": 27,
+    "pos->pos": 173
+  }
+}

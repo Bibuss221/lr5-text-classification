@@ -1,0 +1,16 @@
+rank,A_pos,A_logratio,A_neg,A_logratio_neg,B_pos,B_coef,B_neg,B_coef_neg
+1,mulan,4.317,sphere,-3.398,seen,0.430,bad,-0.716
+2,flynt,4.242,brenner,-3.280,fun,0.406,unfortunately,-0.594
+3,ordell,3.481,farrellys,-3.280,great,0.387,worst,-0.500
+4,guido,3.394,jawbreaker,-3.238,well,0.378,boring,-0.460
+5,shrek,3.332,jolie,-3.170,american,0.328,waste,-0.460
+6,mallory,3.265,bilko,-3.098,bit,0.325,poor,-0.456
+7,winslet,3.156,wayans,-3.098,pulp,0.320,script,-0.437
+8,maximus,3.156,cisco,-3.098,very,0.318,awful,-0.433
+9,apostle,3.156,mona,-3.047,memorable,0.304,nothing,-0.412
+10,lebowski,3.137,psychlos,-3.047,yet,0.303,enough,-0.400
+11,matilda,2.989,jill,-2.992,see,0.303,plot,-0.392
+12,coens,2.989,kersey,-2.992,using,0.300,only,-0.376
+13,existenz,2.942,silverman,-2.992,pace,0.300,falls,-0.361
+14,lambeau,2.942,psychlo,-2.992,mulan,0.287,lame,-0.357
+15,gattaca,2.942,raider,-2.935,sometimes,0.287,tv,-0.349
